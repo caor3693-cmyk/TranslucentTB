@@ -49,7 +49,7 @@ Now that you've built the source, one of the things you can do is translating Tr
 
 ### 1 - Find your language's identifier
 
-In order to translate TranslucentTB in your language, you will have to identify your language's identifer. It is composed of the [ISO 639-1 code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) combined with a dash and the two letter identifier of your country. For example, Chinese is `zh-CN` and British English is `en-UK`. If it is correct, it should be present in the [LCID Structure] documentation.
+Use a language tag with a [language code](https://en.wikipedia.org/wiki/List_of_ISO_639-1_codes) and a region code, such as `zh-CN` for Simplified Chinese in China or `en-GB` for British English. Check the tag and its locale identifier in the [LCID Structure] documentation.
 
 ### 2 - Create new language resources
 

@@ -16,14 +16,15 @@ A lightweight (uses a few MB of RAM and almost no CPU) utility that makes the Wi
   - **Normal**: Regular Windows style. (as if TranslucentTB was not running)
   - **Opaque**: Tinted taskbar, without transparency.
   - **Clear**: Tinted taskbar.
-  - **Blur**: Will make the taskbar slightly blurred. Windows 10 and Windows 11 build 22000 only.
-  - **Acrylic**: Will give the taskbar an appearance similar to Microsoft's Fluent Design guidelines.
-- **Dynamic** modes (these can be used together and each of them provides a taskbar state and color you can customize):
-  - **Visible window**: Will change the taskbar to a different appearance if a window is currently open on the desktop.
-  - **Maximized window**: Will change the taskbar to a different appearance if a window is currently maximised.
-  - **Start opened**: Will change the taskbar appearance when the start menu is opened.
-  - **Search opened**: Will change the taskbar appearance when the search menu (previously Cortana) is open.
-  - **Task View opened**: Will change the taskbar apperance when the Task View (previously Timeline) is open.
+  - **Blur**: Slight blur on Windows 10, Windows 11 XAML taskbars and Windows 11 build 22000 from revision 282.
+  - **Acrylic**: A Fluent Design look.
+- **Dynamic** modes work together. Choose a taskbar state and color for each condition:
+  - **Visible window**: A window is open on the desktop.
+  - **Maximized window**: A window is maximized.
+  - **Start opened**: The Start menu is open.
+  - **Search opened**: Search (formerly Cortana) is open.
+  - **Task View opened**: Task View (formerly Timeline) is open.
+  - **Battery saver**: Only a successful query that reports no system battery hides this menu. The effect depends on your configured appearance.
 - On Windows 10, ability to **show or hide the Aero Peek button** depending on the currently active dynamic mode.
 - On Windows 11, ability to **show or hide the taskbar line** depending on the currently active dynamic mode.
 - Compatible with [RoundedTB](https://github.com/torchgm/RoundedTB)!
